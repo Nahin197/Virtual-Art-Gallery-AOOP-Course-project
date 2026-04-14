@@ -396,6 +396,10 @@ The server listens on **TCP port 12345**. It handles:
 
 Developed as an **Advanced Object-Oriented Programming (AOOP)** course project.
 
+- **Developer** — [@Nahin](https://github.com/Nahin197)
+- **Developer** — [@Montasir](https://github.com/Irfanuzzaman-Montasir)
+- **Developer** — [@Imran](https://github.com/imran-bhuiyan)
+
 - **Repository**: [Nahin197/Virtual-Art-Gallery-AOOP-Course-project](https://github.com/Nahin197/Virtual-Art-Gallery-AOOP-Course-project)
 
 ---
